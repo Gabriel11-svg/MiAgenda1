@@ -1,0 +1,10 @@
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\bin\Debug\MiAgenda1.exe.config
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\bin\Debug\MiAgenda1.exe
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\bin\Debug\MiAgenda1.pdb
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.csproj.AssemblyReference.cache
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.Properties.Resources.resources
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.csproj.GenerateResource.cache
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.exe
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.pdb
+C:\Users\gabri\OneDrive\Desktop\Examen final P3\MiAgenda1\obj\Debug\MiAgenda1.Cita.resources
